@@ -1,0 +1,38 @@
+{
+  "plugin": [
+    "oh-my-opencode"
+  ],
+  "mcp": {
+    "playwright": {
+      "type": "local",
+      "command": ["npx", "@playwright/mcp@latest"]
+    }
+  },
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "volcengine-ark-api": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "volcengine-api",
+      "options": {
+        "baseURL": "https://ark.cn-beijing.volces.com/api/v3",
+        "apiKey": "16197e72-08fc-4c4b-8656-c7e0192304b5"
+      },
+      "models": {
+        "deepseek-v3-2-251201": {
+          "name": "deepseek32-va-api" 
+        },
+        "glm-4-7-251222": {
+          "name": "glm-4.7"
+        },
+        "doubao-seed-1-8-251228": {
+          "name": "doubao-seed-1.8"
+        }
+      }
+    },
+    "alibaba-cn": {
+      "options": {
+        "baseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1"
+      }
+    }
+  }
+}
